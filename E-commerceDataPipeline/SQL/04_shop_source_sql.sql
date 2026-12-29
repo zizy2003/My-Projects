@@ -43,10 +43,9 @@ CREATE TABLE IF NOT EXISTS order_items (
     created_at    timestamptz NOT NULL DEFAULT now(),
     updated_at    timestamptz NOT NULL DEFAULT now(
 
-
+    )
 CREATE INDEX IF NOT EXISTS idx_orders_order_ts        ON orders (order_ts);
 CREATE INDEX IF NOT EXISTS idx_orders_updated_at      ON orders (updated_at);
 CREATE INDEX IF NOT EXISTS idx_order_items_invoice_no ON order_items (invoice_no);
 CREATE INDEX IF NOT EXISTS idx_order_items_updated_at ON order_items (updated_at);
 
-)
